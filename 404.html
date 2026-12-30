@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Code not found — Vet 2 Vet Short Links</title>
+<script>
+(function () {
+  var targets = {"PHR2": "https://sergioshklr.github.io/memorial/samples/kyle/chris-kyle-keepsake.pdf"};
+  var path = location.pathname.replace(/\/+$/, "");
+  var parts = path.split("/");
+  var first = parts[1] || "";
+  var code = first.toUpperCase();
+  if (parts.length === 2 && parts[0] === "" && /^[A-Za-z0-9]+$/.test(first) &&
+      Object.prototype.hasOwnProperty.call(targets, code)) {
+    location.replace(targets[code]);
+  }
+})();
+</script>
+<style>body{font-family:system-ui,sans-serif;max-width:36rem;margin:15vh auto;padding:0 1.25rem;line-height:1.5;color:#222;background:#fff;overflow-wrap:anywhere}a{color:#245b8a}</style>
+</head>
+<body>
+<main>
+<h1>Code not found</h1>
+<p>Check the code and try again.</p>
+</main>
+</body>
+</html>
